@@ -1,10 +1,10 @@
 {
  "_meta": {
-  "gerado_em": "2026-11-29 00:32:31",
-  "snapshot_origem": "bling_data_2026-11-28.json",
-  "window_start": "2026-04-01",
+  "gerado_em": "2026-11-29 18:45:05",
+  "snapshot_origem": "bling_data_2026-11-29.json",
+  "window_start": "2024-11-01",
   "totais": {
-   "contas_pagar_pagas": 566,
+   "contas_pagar_pagas": 567,
    "contas_receber_recebidas": 73,
    "contas_pagar_em_aberto": 84,
    "contas_receber_em_aberto": 12
@@ -11507,7 +11507,7 @@
    "data_emissao": "2026-01-07",
    "data_pagamento": "",
    "competencia": "2026-11-05",
-   "valor": "9155,84",
+   "valor": "8951,60",
    "saldo": "0,00",
    "numero_documento": "",
    "historico": "CARTÃO DE CREDITO BRADESCO -  BOLETO ITAU",
@@ -11621,6 +11621,27 @@
    "contato_documento": "",
    "categoria_id": 14672839295,
    "categoria_descricao": "IOF",
+   "categoria_tipo": 1,
+   "portador_id": 14892107625
+  },
+  {
+   "id": 24868807308,
+   "situacao_codigo": 2,
+   "situacao": "Paga",
+   "vencimento": "2026-11-18",
+   "vencimento_original": "2026-11-20",
+   "data_emissao": "2026-01-19",
+   "data_pagamento": "",
+   "competencia": "2026-11-18",
+   "valor": "10000,00",
+   "saldo": "0,00",
+   "numero_documento": "401/11",
+   "historico": "ACORDO TRABALHISTA - PARC. 11/20",
+   "contato_id": 16593169188,
+   "contato_nome": "GEREMIAS FERREIRA LIMA 37305076805",
+   "contato_documento": "38625826000119",
+   "categoria_id": 14665159865,
+   "categoria_descricao": "Serviços de terceiros",
    "categoria_tipo": 1,
    "portador_id": 14892107625
   },
