@@ -1,12 +1,12 @@
 {
  "_meta": {
-  "gerado_em": "2026-12-03 17:14:07",
+  "gerado_em": "2026-12-03 20:09:42",
   "snapshot_origem": "bling_data_2026-12-03.json",
   "window_start": "2026-05-01",
   "totais": {
    "contas_pagar_pagas": 571,
    "contas_receber_recebidas": 74,
-   "contas_pagar_em_aberto": 86,
+   "contas_pagar_em_aberto": 87,
    "contas_receber_em_aberto": 16
   }
  },
@@ -13579,6 +13579,27 @@
    "categoria_id": 0,
    "categoria_descricao": "",
    "categoria_tipo": "",
+   "portador_id": 14892107625
+  },
+  {
+   "id": 27604139369,
+   "situacao_codigo": 1,
+   "situacao": "Em aberto",
+   "vencimento": "2026-12-07",
+   "vencimento_original": "2026-12-07",
+   "data_emissao": "2026-12-03",
+   "data_pagamento": "",
+   "competencia": "2026-09-23",
+   "valor": "5694,00",
+   "saldo": "5694,00",
+   "numero_documento": "000443/01",
+   "historico": "Ref. a NF nº 000443",
+   "contato_id": 18564544473,
+   "contato_nome": "PRW COMERCIO E SERVICOS DE PRODUTOS PROMOCIONAIS LTDA",
+   "contato_documento": "60840864000143",
+   "categoria_id": 14734483891,
+   "categoria_descricao": "2010000011 - MATERIAL ESCRITORIO",
+   "categoria_tipo": 1,
    "portador_id": 14892107625
   },
   {
