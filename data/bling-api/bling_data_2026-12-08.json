@@ -1,21 +1,12 @@
 {
   "_metadata": {
-    "fetched_at": "2026-12-08 18:56:56",
+    "fetched_at": "2026-12-08 22:17:25",
     "today": "2026-12-08",
     "lixeira_descartados": [],
-    "baixados_fora_janela": [
-      {
-        "dataset": "contas_pagar_em_aberto",
-        "id": 25500441736,
-        "vencimento": "2026-12-21",
-        "valor": "1177,50",
-        "contato": "SERRANO CONTABILIDADE LIMITADA",
-        "motivo": "404 (excluído)"
-      }
-    ],
+    "baixados_fora_janela": [],
     "merged_historico": true,
     "window_start": "2026-05-01",
-    "preservados_do_historico": 457
+    "preservados_do_historico": 456
   },
   "categorias": [
     {
