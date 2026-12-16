@@ -1,12 +1,21 @@
 {
   "_metadata": {
-    "fetched_at": "2026-12-16 05:56:31",
+    "fetched_at": "2026-12-16 16:55:37",
     "today": "2026-12-16",
     "lixeira_descartados": [],
-    "baixados_fora_janela": [],
+    "baixados_fora_janela": [
+      {
+        "dataset": "contas_pagar_em_aberto",
+        "id": 24767297108,
+        "vencimento": "2026-12-21",
+        "valor": "61,50",
+        "contato": "RECEITA FEDERAL",
+        "motivo": "404 (excluído)"
+      }
+    ],
     "merged_historico": true,
     "window_start": "2026-05-01",
-    "preservados_do_historico": 456
+    "preservados_do_historico": 457
   },
   "categorias": [
     {
@@ -2400,44 +2409,44 @@
       "portador_id": 14892107625
     },
     {
-      "id": 24767297108,
+      "id": 27737128669,
       "situacao_codigo": 1,
       "situacao": "Em aberto",
-      "vencimento": "2026-12-21",
-      "vencimento_original": "2026-12-21",
-      "data_emissao": "2026-01-06",
+      "vencimento": "2026-12-18",
+      "vencimento_original": "2026-12-18",
+      "data_emissao": "2026-12-16",
       "data_pagamento": "",
-      "competencia": "2026-12-30",
-      "valor": "61,50",
-      "saldo": "61,50",
-      "numero_documento": "",
-      "historico": "DCTFWEB - ABRIL/2026",
-      "contato_id": 16925497223,
-      "contato_nome": "RECEITA FEDERAL",
-      "contato_documento": "",
-      "categoria_id": 14665159843,
-      "categoria_descricao": "Impostos sobre vendas",
-      "categoria_tipo": 1,
-      "portador_id": 14892107625
-    },
-    {
-      "id": 26930450702,
-      "situacao_codigo": 1,
-      "situacao": "Em aberto",
-      "vencimento": "2026-12-21",
-      "vencimento_original": "2026-12-21",
-      "data_emissao": "2026-09-21",
-      "data_pagamento": "",
-      "competencia": "2026-11-21",
+      "competencia": "2026-12-01",
       "valor": "13000,00",
       "saldo": "13000,00",
-      "numero_documento": "",
-      "historico": "PREVISÃO PRESTAÇÃO DE SERVIÇOS",
+      "numero_documento": "000011/01",
+      "historico": "Ref. a NF nº 000011",
       "contato_id": 16593154786,
       "contato_nome": "M. DE Q. MACEDO - EPP",
       "contato_documento": "29137740000156",
       "categoria_id": 14665159865,
       "categoria_descricao": "Serviços de terceiros",
+      "categoria_tipo": 1,
+      "portador_id": 14892107625
+    },
+    {
+      "id": 27739038140,
+      "situacao_codigo": 1,
+      "situacao": "Em aberto",
+      "vencimento": "2026-12-18",
+      "vencimento_original": "2026-12-18",
+      "data_emissao": "2026-12-16",
+      "data_pagamento": "",
+      "competencia": "2026-12-16",
+      "valor": "174,00",
+      "saldo": "174,00",
+      "numero_documento": "",
+      "historico": "IRPJ - RETIDOS - 11/2026",
+      "contato_id": 16681427358,
+      "contato_nome": "IRPJ",
+      "contato_documento": "",
+      "categoria_id": 14738278779,
+      "categoria_descricao": "IRPJ",
       "categoria_tipo": 1,
       "portador_id": 14892107625
     },
