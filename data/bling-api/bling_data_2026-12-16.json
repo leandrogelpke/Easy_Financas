@@ -1,21 +1,12 @@
 {
   "_metadata": {
-    "fetched_at": "2026-12-16 01:45:15",
+    "fetched_at": "2026-12-16 04:22:32",
     "today": "2026-12-16",
     "lixeira_descartados": [],
-    "baixados_fora_janela": [
-      {
-        "dataset": "contas_pagar_em_aberto",
-        "id": 25500461310,
-        "vencimento": "2026-12-21",
-        "valor": "6500,00",
-        "contato": "Eduardo Faria de Godoy 29853590824",
-        "motivo": "404 (excluído)"
-      }
-    ],
+    "baixados_fora_janela": [],
     "merged_historico": true,
     "window_start": "2026-05-01",
-    "preservados_do_historico": 457
+    "preservados_do_historico": 456
   },
   "categorias": [
     {
