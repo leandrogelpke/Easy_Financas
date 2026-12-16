@@ -1,21 +1,12 @@
 {
   "_metadata": {
-    "fetched_at": "2026-12-16 16:55:37",
+    "fetched_at": "2026-12-16 19:37:24",
     "today": "2026-12-16",
     "lixeira_descartados": [],
-    "baixados_fora_janela": [
-      {
-        "dataset": "contas_pagar_em_aberto",
-        "id": 24767297108,
-        "vencimento": "2026-12-21",
-        "valor": "61,50",
-        "contato": "RECEITA FEDERAL",
-        "motivo": "404 (excluído)"
-      }
-    ],
+    "baixados_fora_janela": [],
     "merged_historico": true,
     "window_start": "2026-05-01",
-    "preservados_do_historico": 457
+    "preservados_do_historico": 456
   },
   "categorias": [
     {
