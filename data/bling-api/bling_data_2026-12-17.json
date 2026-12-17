@@ -1,29 +1,12 @@
 {
   "_metadata": {
-    "fetched_at": "2026-12-17 13:31:02",
+    "fetched_at": "2026-12-17 16:42:08",
     "today": "2026-12-17",
     "lixeira_descartados": [],
-    "baixados_fora_janela": [
-      {
-        "dataset": "contas_pagar_em_aberto",
-        "id": 24771251896,
-        "vencimento": "2026-12-15",
-        "valor": "8326,15",
-        "contato": "CARTAO DE CREDITO",
-        "motivo": "situacao 2"
-      },
-      {
-        "dataset": "contas_pagar_em_aberto",
-        "id": 24868807323,
-        "vencimento": "2026-12-17",
-        "valor": "10000,00",
-        "contato": "GEREMIAS FERREIRA LIMA 37305076805",
-        "motivo": "situacao 2"
-      }
-    ],
+    "baixados_fora_janela": [],
     "merged_historico": true,
     "window_start": "2026-05-01",
-    "preservados_do_historico": 458
+    "preservados_do_historico": 456
   },
   "categorias": [
     {
