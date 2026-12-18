@@ -3,13 +3,13 @@
     "workflow": "update",
     "agente": "principal",
     "trigger": "workflow_dispatch",
-    "run_id": "50394468283",
-    "run_number": "659",
-    "run_url": "https://github.com/leandrogelpke/Easy_Financas/actions/runs/50394468283",
-    "started_at_utc": "2026-12-18 21:43:35",
-    "ended_at_utc": "2026-12-18 21:45:17",
-    "ended_at_brt": "2026-12-18 18:45:17",
-    "duration_s": 102
+    "run_id": "50395376695",
+    "run_number": "660",
+    "run_url": "https://github.com/leandrogelpke/Easy_Financas/actions/runs/50395376695",
+    "started_at_utc": "2026-12-18 21:48:51",
+    "ended_at_utc": "2026-12-18 21:50:35",
+    "ended_at_brt": "2026-12-18 18:50:35",
+    "duration_s": 104
   },
   "steps": {
     "fetch": "success",
@@ -25,7 +25,7 @@
   },
   "records": {
     "snapshot_file": "bling_data_2026-12-18.json",
-    "fetched_at": "2026-12-18 18:45:03",
+    "fetched_at": "2026-12-18 18:50:18",
     "total": 775,
     "contas_pagar_em_aberto": 112,
     "contas_pagar_pagas": 579,
@@ -34,7 +34,7 @@
     "categorias": 220,
     "contatos": 99
   },
-  "commit_hash": "1ed628cb87071d3b4edec4bc7fdb12d2b78c1f9c",
+  "commit_hash": "a7466f162c71de5662f332b9518d95800554cedb",
   "warnings": [],
   "errors": [],
   "ok": true
