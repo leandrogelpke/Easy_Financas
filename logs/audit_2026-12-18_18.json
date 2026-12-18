@@ -1,5 +1,5 @@
 {
-  "generated_at_brt": "2026-12-18 18:45:37",
+  "generated_at_brt": "2026-12-18 18:50:53",
   "auditor": "ci_auditor.py",
   "target_update_log": "update_2026-12-18_18.json",
   "upstream_conclusion": "success",
@@ -50,7 +50,7 @@
     {
       "check": "push_pages",
       "severity": "ok",
-      "detail": "Publicado. Commit 1ed628cb87071d3b4edec4bc7fdb12d2b78c1f9c.",
+      "detail": "Publicado. Commit a7466f162c71de5662f332b9518d95800554cedb.",
       "recommendation": ""
     },
     {
@@ -87,7 +87,7 @@
   "recommendations": [],
   "links": {
     "dashboard": "https://leandrogelpke.github.io/Easy_Financas/",
-    "audit_run": "https://github.com/leandrogelpke/Easy_Financas/actions/runs/50394854629",
-    "update_run": "https://github.com/leandrogelpke/Easy_Financas/actions/runs/50394468283"
+    "audit_run": "https://github.com/leandrogelpke/Easy_Financas/actions/runs/50395717111",
+    "update_run": "https://github.com/leandrogelpke/Easy_Financas/actions/runs/50395376695"
   }
 }
