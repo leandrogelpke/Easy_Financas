@@ -1,0 +1,10 @@
+{
+  "_nota": "Lançamentos cujo fornecedor no Bling não é quem recebeu o serviço. Troca só o contato_nome por id exato (audit.py::aplicar_reatribuicoes), aplicada no JSON (build-html) e nos CSVs (dre_render). Valor e data intactos; histórico ganha a marca [reatribuído de ...].",
+  "a_pagar": [
+    {
+      "id": 26892151089,
+      "contato_nome": "MARCUS VINICIUS",
+      "motivo": "NF 4 do Alan (R$ 12.000, venc 25/09/2026) = mensalidade de set/26 do Marcus faturada via Alan antes do CNPJ dele (Mevolution). Auditoria 18/12/2026, confirmado pelo Leandro."
+    }
+  ]
+}

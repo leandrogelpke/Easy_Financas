@@ -8,7 +8,12 @@
     "1000 MARCAS",
     "ATLANTIS"
   ],
-  "pontuais_sempre": [],
+  "pontuais_sempre": [
+    "MUSEU DE ARTE",
+    "USINA SAO FRANCISCO",
+    "ATACADAO"
+  ],
   "contratos_projetados": [],
-  "_nota_contrato_50k": "O contrato TOTVS de R$ 50K/mês NÃO é somado por projeção: Leandro confirmou em 02/09/2026 que os 50K JÁ estão contidos no faturamento recorrente de ~60-70K (substitui/formaliza comissões, não é receita adicional). Os lançamentos de 50K no Bling (set/26, jan-ago/27) contam normalmente nos meses em que existem, como recorrentes; a média rolante se ajusta sozinha quando forem recebidos."
+  "_nota_contrato_50k": "O contrato TOTVS de R$ 50K/mês NÃO é somado por projeção: Leandro confirmou em 02/09/2026 que os 50K JÁ estão contidos no faturamento recorrente de ~60-70K (substitui/formaliza comissões, não é receita adicional). Os lançamentos de 50K no Bling (set/26, jan-ago/27) contam normalmente nos meses em que existem, como recorrentes; a média rolante se ajusta sozinha quando forem recebidos.",
+  "_nota_pontuais": "18/12/2026 (auditoria): MASP (10K nov/26), Usina São Francisco (5,6K nov/26, customização) e Atacadão (7K intermitente) entravam na média recorrente e inflavam a projeção 2027 em ~R$ 11K/mês."
 }

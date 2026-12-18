@@ -904,6 +904,42 @@ def _load_lancamentos_ignorados() -> dict[int, str]:
         return {}
 
 
+def _id_int(r: dict) -> int | None:
+    """id do lançamento como int — o snapshot JSON traz int, os CSVs trazem
+    string. Sem isso, listas por id (ignorados/reatribuídos) não casam no
+    caminho CSV (DRE/P&L/Simulador)."""
+    try:
+        return int(str(r.get("id") or "").strip())
+    except (TypeError, ValueError):
+        return None
+
+
+def aplicar_reatribuicoes(rows: list[dict]) -> list[dict]:
+    """lancamentos_reatribuidos.json — lançamentos cujo FORNECEDOR no Bling
+    não é quem de fato recebeu o serviço (ex.: NF 4 do Alan em set/26 =
+    mensalidade do Marcus, faturada via Alan antes do CNPJ dele). Troca só
+    o contato_nome (match por id EXATO), valor e data ficam intactos, e
+    marca o histórico pra trilha. Arquivo ausente → rows inalteradas."""
+    try:
+        p = Path(__file__).resolve().parent / "lancamentos_reatribuidos.json"
+        d = json.loads(p.read_text(encoding="utf-8"))
+        mapa = {int(e["id"]): e for e in d.get("a_pagar", []) if e.get("id") and e.get("contato_nome")}
+    except Exception:
+        return rows
+    if not mapa:
+        return rows
+    out = []
+    for r in rows:
+        e = mapa.get(_id_int(r))
+        if e is not None:
+            r = dict(r)
+            r["contato_nome_bling"] = r.get("contato_nome", "")
+            r["contato_nome"] = e["contato_nome"]
+            r["historico"] = f"{r.get('historico') or ''} [reatribuído de {r['contato_nome_bling']}]".strip()
+        out.append(r)
+    return out
+
+
 def _load_provisoes_encerradas() -> list[dict]:
     """Carrega provisoes_encerradas.json (decisões manuais do Leandro).
 
@@ -1012,11 +1048,11 @@ def reconcile_em_aberto(
         # (-1) id excluído na UI do Bling mas ainda devolvido pela API
         #      (lancamentos_ignorados.json — ex.: NF 4581036 TOTVS, série
         #      relançada em 09/09/26). Match por id exato, nada de heurística.
-        if r.get("id") in _ignorados:
+        if _id_int(r) in _ignorados:
             ajustes.append({
                 "tipo": "LANCAMENTO_IGNORADO", "contato": r.get("contato_nome", ""),
                 "contato_id": r.get("contato_id"), "venc": vc, "valor": v,
-                "historico": hist[:80], "motivo": _ignorados[r.get("id")][:120],
+                "historico": hist[:80], "motivo": _ignorados[_id_int(r)][:120],
             })
             continue
 

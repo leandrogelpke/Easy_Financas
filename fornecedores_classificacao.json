@@ -414,7 +414,11 @@
     },
     {
       "aliases": [
-        "MARCUS VINICIUS"
+        "MARCUS VINICIUS",
+        "MEVOLUTION GESTAO & TECNOLOGIA LTDA",
+        "MEVOLUTION GESTAO & TECNOLOGIA",
+        "MEVOLUTION GESTAO E TECNOLOGIA LTDA",
+        "MEVOLUTION"
       ],
       "id": "marcus",
       "display": "Marcus Vinicius",
@@ -426,7 +430,7 @@
         "sub": "Prestadores PJ",
         "label": "Marcus Vinicius (PJ)"
       },
-      "obs": "Sem CNPJ próprio ainda — mensalidade de R$ 12K fatura via Alan; este contato só concentra reembolsos até o CNPJ sair."
+      "obs": "PJ do Marcus = MEVOLUTION GESTAO & TECNOLOGIA (12K/mês desde out/26; confirmado pelo Leandro em 18/12/2026). Set/26 faturou via Alan (NF 4, reatribuída em lancamentos_reatribuidos.json)."
     },
     {
       "aliases": [

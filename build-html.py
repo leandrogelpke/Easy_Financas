@@ -3097,6 +3097,14 @@ def main() -> int:
     snapshot = find_latest_snapshot(in_dir)
     print(f"[ok] lendo snapshot: {snapshot.name}")
     data = json.loads(snapshot.read_text(encoding="utf-8"))
+    # Reatribuição por id (lancamentos_reatribuidos.json) — mesma regra que
+    # dre_render._load_bling_csvs aplica no caminho CSV.
+    try:
+        from audit import aplicar_reatribuicoes as _reatr  # type: ignore
+        for _k in ("contas_pagar_pagas", "contas_pagar_em_aberto"):
+            data[_k] = _reatr(data.get(_k, []))
+    except Exception:
+        pass
 
     pagas      = data.get("contas_pagar_pagas", [])
     receber    = data.get("contas_receber_em_aberto", [])

@@ -1485,7 +1485,9 @@ def _load_bling_csvs(bling_dir: Path) -> tuple:
     # audit.py — evita dupla contagem na projeção e mantém DRE/P&L e a
     # auditoria alinhados com Visão Geral / Caixa.
     try:
-        from audit import reconcile_em_aberto, injetar_projecoes_manuais  # type: ignore
+        from audit import reconcile_em_aberto, injetar_projecoes_manuais, aplicar_reatribuicoes  # type: ignore
+        pagas = aplicar_reatribuicoes(pagas)
+        em_aberto = aplicar_reatribuicoes(em_aberto)
         em_aberto, _ = reconcile_em_aberto(pagas, em_aberto)
         em_aberto, _ = injetar_projecoes_manuais(em_aberto, pagas)
     except Exception:

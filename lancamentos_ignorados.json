@@ -1,6 +1,29 @@
 {
   "_nota": "Ids que a API do Bling devolve mas que não devem entrar no dashboard. Com a sonda de lixeira no fetch (17/09), exclusões na UI são detectadas sozinhas (404 no detalhe) — esta lista fica só pra casos que a API insiste em devolver como vivos. Remoção por id exato, trilha LANCAMENTO_IGNORADO na Auditoria.",
   "a_pagar": [
-    {"id": 26821083378, "motivo": "NF 4581036 TOTVS — cópia duplicada de 26/10/2026 (R$ 4.211,31); a API devolve as duas séries vivas (083378 e 163734). Manter até o financeiro excluir uma no Bling — a sonda detecta e aí esta entrada pode sair."}
+    {
+      "id": 26821083378,
+      "motivo": "NF 4581036 TOTVS — cópia duplicada de 26/10/2026 (R$ 4.211,31); a API devolve as duas séries vivas (083378 e 163734). Manter até o financeiro excluir uma no Bling — a sonda detecta e aí esta entrada pode sair."
+    },
+    {
+      "id": 27728038679,
+      "motivo": "OpenAI NF 650112026 — parcela de R$ 130 da cobrança de R$ 650 (11/09/26) que já foi paga na fatura do cartão de out/26 (R$ 17.182,66). Dupla contagem; auditoria 18/12/2026."
+    },
+    {
+      "id": 27728038699,
+      "motivo": "OpenAI NF 650112026 — parcela de R$ 130 da cobrança de R$ 650 (11/09/26) que já foi paga na fatura do cartão de out/26 (R$ 17.182,66). Dupla contagem; auditoria 18/12/2026."
+    },
+    {
+      "id": 27728038716,
+      "motivo": "OpenAI NF 650112026 — parcela de R$ 130 da cobrança de R$ 650 (11/09/26) que já foi paga na fatura do cartão de out/26 (R$ 17.182,66). Dupla contagem; auditoria 18/12/2026."
+    },
+    {
+      "id": 27728038738,
+      "motivo": "OpenAI NF 650112026 — parcela de R$ 130 da cobrança de R$ 650 (11/09/26) que já foi paga na fatura do cartão de out/26 (R$ 17.182,66). Dupla contagem; auditoria 18/12/2026."
+    },
+    {
+      "id": 27728038753,
+      "motivo": "OpenAI NF 650112026 — parcela de R$ 130 da cobrança de R$ 650 (11/09/26) que já foi paga na fatura do cartão de out/26 (R$ 17.182,66). Dupla contagem; auditoria 18/12/2026."
+    }
   ]
 }
