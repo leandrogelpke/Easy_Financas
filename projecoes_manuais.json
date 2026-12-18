@@ -18,19 +18,6 @@
       "categoria": "Salários Comercial"
     },
     {
-      "id": "maickon",
-      "label": "Maickon (PJ) — 13K/mês",
-      "valor": 13000,
-      "dia_venc": 20,
-      "inicio": "2026-09",
-      "fim": null,
-      "contato_display": "MAICKON",
-      "match_contatos": [
-        "MAICKON"
-      ],
-      "categoria": "Salários Comercial"
-    },
-    {
       "id": "isabel_salario",
       "label": "Isabel Felix — salário 8K (reembolsos/comissões fora do match)",
       "valor": 8000,

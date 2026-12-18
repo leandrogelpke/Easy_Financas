@@ -38,15 +38,16 @@
         "M. DE Q. MACEDO"
       ],
       "id": "macedo",
-      "display": "M. de Q. Macedo",
+      "display": "Maickon (M. de Q. Macedo)",
       "cat": "Pessoal",
       "st": "Não orçado",
       "sc": "bgr",
       "dre": {
         "grupo": "desp_pessoal",
         "sub": "Prestadores PJ",
-        "label": "Macedo (PJ)"
-      }
+        "label": "Maickon / Macedo (PJ)"
+      },
+      "obs": "M. de Q. Macedo = PJ do Maickon (confirmado pelo Leandro em 18/12/2026). Caiu de 23K para 13K em set/26 quando o Maickon virou sócio."
     },
     {
       "aliases": [
