@@ -1,45 +1,12 @@
 {
   "_metadata": {
-    "fetched_at": "2026-12-21 19:35:01",
+    "fetched_at": "2026-12-21 22:22:42",
     "today": "2026-12-21",
     "lixeira_descartados": [],
-    "baixados_fora_janela": [
-      {
-        "dataset": "contas_pagar_em_aberto",
-        "id": 25500441754,
-        "vencimento": "2027-01-20",
-        "valor": "785,00",
-        "contato": "SERRANO CONTABILIDADE LIMITADA",
-        "motivo": "404 (excluído)"
-      },
-      {
-        "dataset": "contas_pagar_em_aberto",
-        "id": 25500461332,
-        "vencimento": "2027-01-20",
-        "valor": "6500,00",
-        "contato": "Eduardo Faria de Godoy 29853590824",
-        "motivo": "404 (excluído)"
-      },
-      {
-        "dataset": "contas_pagar_em_aberto",
-        "id": 25500441774,
-        "vencimento": "2027-02-22",
-        "valor": "785,00",
-        "contato": "SERRANO CONTABILIDADE LIMITADA",
-        "motivo": "404 (excluído)"
-      },
-      {
-        "dataset": "contas_pagar_em_aberto",
-        "id": 25500461356,
-        "vencimento": "2027-02-22",
-        "valor": "6500,00",
-        "contato": "Eduardo Faria de Godoy 29853590824",
-        "motivo": "404 (excluído)"
-      }
-    ],
+    "baixados_fora_janela": [],
     "merged_historico": true,
     "window_start": "2026-05-01",
-    "preservados_do_historico": 463
+    "preservados_do_historico": 459
   },
   "categorias": [
     {
