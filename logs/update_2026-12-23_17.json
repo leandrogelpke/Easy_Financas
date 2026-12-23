@@ -1,0 +1,45 @@
+{
+  "run": {
+    "workflow": "update",
+    "agente": "principal",
+    "trigger": "schedule",
+    "run_id": "51432330762",
+    "run_number": "675",
+    "run_url": "https://github.com/leandrogelpke/Easy_Financas/actions/runs/51432330762",
+    "started_at_utc": "2026-12-23 20:36:00",
+    "ended_at_utc": "2026-12-23 20:36:31",
+    "ended_at_brt": "2026-12-23 17:36:31",
+    "duration_s": 31
+  },
+  "steps": {
+    "fetch": "failure",
+    "merge_historico": "skipped",
+    "token_refresh": "unchanged",
+    "build": "success",
+    "gate_test_audit": "success",
+    "gate_test_build": "success",
+    "gate_test_merge": "success",
+    "gate_test_projecao": "skipped",
+    "precommit": "success",
+    "push": "skipped"
+  },
+  "records": {
+    "snapshot_file": "bling_data_2026-12-23.json",
+    "fetched_at": "2026-12-23 14:14:49",
+    "total": 868,
+    "contas_pagar_em_aberto": 189,
+    "contas_pagar_pagas": 595,
+    "contas_receber_em_aberto": 12,
+    "contas_receber_recebidas": 72,
+    "categorias": 220,
+    "contatos": 99
+  },
+  "commit_hash": null,
+  "warnings": [
+    "Publicação bloqueada pelo gate — última versão boa mantida no ar."
+  ],
+  "errors": [
+    "Fetch do Bling não concluiu com sucesso. Últimas linhas: File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py\", line 536, in _open | result = self._call_chain(self.handle_open, protocol, protocol + | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py\", line 496, in _call_chain | result = func(*args) | ^^^^^^^^^^^ | File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py\", line 1404, in https_open | return self.do_open(http.client.HTTPSConnection, req, | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py\", line 1364, in do_open | raise URLError(err) | urllib.error.URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  ],
+  "ok": false
+}
