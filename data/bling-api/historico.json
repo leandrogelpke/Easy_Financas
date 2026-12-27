@@ -1,10 +1,10 @@
 {
  "_meta": {
-  "gerado_em": "2026-12-26 22:47:08",
-  "snapshot_origem": "bling_data_2026-12-26.json",
-  "window_start": "2026-05-01",
+  "gerado_em": "2026-12-27 17:02:05",
+  "snapshot_origem": "bling_data_2026-12-27.json",
+  "window_start": "2024-12-01",
   "totais": {
-   "contas_pagar_pagas": 596,
+   "contas_pagar_pagas": 595,
    "contas_receber_recebidas": 72,
    "contas_pagar_em_aberto": 188,
    "contas_receber_em_aberto": 12
@@ -12062,27 +12062,6 @@
    "contato_documento": "24728788857",
    "categoria_id": 14734483888,
    "categoria_descricao": "2010000008 - REEMBOLSOS KM",
-   "categoria_tipo": 1,
-   "portador_id": 14892107625
-  },
-  {
-   "id": 24771251896,
-   "situacao_codigo": 2,
-   "situacao": "Paga",
-   "vencimento": "2026-12-15",
-   "vencimento_original": "2026-12-15",
-   "data_emissao": "2026-01-07",
-   "data_pagamento": "",
-   "competencia": "2026-12-05",
-   "valor": "8326,15",
-   "saldo": "0,00",
-   "numero_documento": "",
-   "historico": "CARTÃO DE CREDITO - DÉBITO AUTOMATICO",
-   "contato_id": 16596986114,
-   "contato_nome": "CARTAO DE CREDITO",
-   "contato_documento": "",
-   "categoria_id": 14737459393,
-   "categoria_descricao": "Hosting/Sistemas",
    "categoria_tipo": 1,
    "portador_id": 14892107625
   },
