@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "fetched_at": "2026-12-29 14:57:36",
+    "fetched_at": "2026-12-29 18:49:58",
     "today": "2026-12-29",
     "lixeira_descartados": [],
     "baixados_fora_janela": [],
@@ -6076,27 +6076,6 @@
     }
   ],
   "contas_receber_em_aberto": [
-    {
-      "id": 27600365209,
-      "situacao_codigo": 1,
-      "situacao": "Em aberto",
-      "vencimento": "2026-12-15",
-      "vencimento_original": "",
-      "data_emissao": "2026-12-03",
-      "data_pagamento": "",
-      "competencia": "",
-      "valor": "2814,56",
-      "saldo": "",
-      "numero_documento": "",
-      "historico": "",
-      "contato_id": 16547062910,
-      "contato_nome": "1000 MARCAS SAFETY BRASIL EIRELI",
-      "contato_documento": "23622391000181",
-      "categoria_id": "",
-      "categoria_descricao": "",
-      "categoria_tipo": "",
-      "portador_id": ""
-    },
     {
       "id": 24980245593,
       "situacao_codigo": 1,
@@ -20376,6 +20355,27 @@
       "contato_id": 16547090829,
       "contato_nome": "TOTVS S.A. SANTA CATARINA",
       "contato_documento": "53113791001790",
+      "categoria_id": "",
+      "categoria_descricao": "",
+      "categoria_tipo": "",
+      "portador_id": ""
+    },
+    {
+      "id": 27600365209,
+      "situacao_codigo": 2,
+      "situacao": "Recebida",
+      "vencimento": "2026-12-15",
+      "vencimento_original": "",
+      "data_emissao": "2026-12-03",
+      "data_pagamento": "",
+      "competencia": "",
+      "valor": "2814,56",
+      "saldo": "",
+      "numero_documento": "",
+      "historico": "",
+      "contato_id": 16547062910,
+      "contato_nome": "1000 MARCAS SAFETY BRASIL EIRELI",
+      "contato_documento": "23622391000181",
       "categoria_id": "",
       "categoria_descricao": "",
       "categoria_tipo": "",

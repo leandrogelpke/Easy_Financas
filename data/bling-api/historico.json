@@ -1,13 +1,13 @@
 {
  "_meta": {
-  "gerado_em": "2026-12-29 17:57:36",
+  "gerado_em": "2026-12-29 21:49:58",
   "snapshot_origem": "bling_data_2026-12-29.json",
   "window_start": "2026-05-01",
   "totais": {
    "contas_pagar_pagas": 597,
-   "contas_receber_recebidas": 72,
+   "contas_receber_recebidas": 73,
    "contas_pagar_em_aberto": 187,
-   "contas_receber_em_aberto": 12
+   "contas_receber_em_aberto": 11
   }
  },
  "contas_pagar_pagas": [
@@ -14061,6 +14061,27 @@
    "categoria_descricao": "",
    "categoria_tipo": "",
    "portador_id": ""
+  },
+  {
+   "id": 27600365209,
+   "situacao_codigo": 2,
+   "situacao": "Recebida",
+   "vencimento": "2026-12-15",
+   "vencimento_original": "",
+   "data_emissao": "2026-12-03",
+   "data_pagamento": "",
+   "competencia": "",
+   "valor": "2814,56",
+   "saldo": "",
+   "numero_documento": "",
+   "historico": "",
+   "contato_id": 16547062910,
+   "contato_nome": "1000 MARCAS SAFETY BRASIL EIRELI",
+   "contato_documento": "23622391000181",
+   "categoria_id": "",
+   "categoria_descricao": "",
+   "categoria_tipo": "",
+   "portador_id": ""
   }
  ],
  "contas_pagar_em_aberto": [
@@ -17993,27 +18014,6 @@
   }
  ],
  "contas_receber_em_aberto": [
-  {
-   "id": 27600365209,
-   "situacao_codigo": 1,
-   "situacao": "Em aberto",
-   "vencimento": "2026-12-15",
-   "vencimento_original": "",
-   "data_emissao": "2026-12-03",
-   "data_pagamento": "",
-   "competencia": "",
-   "valor": "2814,56",
-   "saldo": "",
-   "numero_documento": "",
-   "historico": "",
-   "contato_id": 16547062910,
-   "contato_nome": "1000 MARCAS SAFETY BRASIL EIRELI",
-   "contato_documento": "23622391000181",
-   "categoria_id": "",
-   "categoria_descricao": "",
-   "categoria_tipo": "",
-   "portador_id": ""
-  },
   {
    "id": 24980245593,
    "situacao_codigo": 1,
