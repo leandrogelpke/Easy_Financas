@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "gerado_em": "2026-12-31 21:21:42",
+  "gerado_em": "2027-01-01 00:25:43",
   "snapshot_origem": "bling_data_2026-12-31.json",
-  "window_start": "2026-05-01",
+  "window_start": "2026-06-01",
   "totais": {
    "contas_pagar_pagas": 599,
    "contas_receber_recebidas": 73,
